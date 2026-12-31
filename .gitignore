@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+build-linux/
+build-llama/
+third_party/llama.cpp/
+third_party/LLAMA_COMMIT.txt
+*.gguf
+*.exe
+dist/
